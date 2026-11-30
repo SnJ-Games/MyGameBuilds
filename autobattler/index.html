@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SnJ Games</title>
+    <!-- Hardening for the game-iframe window (ADR-0002): only this site's
+         own game builds may be embedded. If games move to a separate origin
+         later, add that origin here (frame-src 'self' https://games.example.com). -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="frame-src 'self'"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/MyGameBuilds/assets/index-D3oEeHMr.js"></script>
+    <link rel="stylesheet" crossorigin href="/MyGameBuilds/assets/index-DBPgJ2GB.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
