@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "at": "2026-12-14T19:40:28.542Z",
+      "target": ".",
+      "files": [
+        "assets/index-BJKX3uAH.css",
+        "assets/index-Dy9Lw4Gr.js",
+        "autobattler/index.html",
+        "games/release.json",
+        "index.html"
+      ]
+    },
+    {
       "at": "2026-12-14T19:39:45.411Z",
       "target": "games/autobattler",
       "files": [
