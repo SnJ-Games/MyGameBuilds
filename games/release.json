@@ -1,0 +1,4 @@
+{
+  "build": ["autobattler", "odd-one-out"],
+  "deploy": ["autobattler", "odd-one-out"]
+}
